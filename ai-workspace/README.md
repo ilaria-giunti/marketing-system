@@ -21,7 +21,7 @@ A team talks in Slack, plans in Asana, writes in Notion and asks an AI in anothe
 
 ![AI workspace: example of the output, invented data](screenshots/output.png)
 
-**The interactive demo**
+**[Try the interactive demo](https://ilaria-giunti-portfolio.vercel.app/work/compagnia/#demo)**
 
 ![AI workspace: the demo, invented data](screenshots/demo.png)
 

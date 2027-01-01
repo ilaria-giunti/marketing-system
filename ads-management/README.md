@@ -21,7 +21,7 @@ Several brands advertise every day. Budgets, images and results change faster th
 
 ![Ads management: example of the output, invented data](screenshots/output.png)
 
-**The interactive demo**
+**[Try the interactive demo](https://ilaria-giunti-portfolio.vercel.app/work/meta/#demo)**
 
 ![Ads management: the demo, invented data](screenshots/demo.png)
 

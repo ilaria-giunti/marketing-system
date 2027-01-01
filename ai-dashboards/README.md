@@ -21,7 +21,7 @@ Companies already have their data in one place, and many dashboards. Someone sti
 
 ![AI dashboards: example of the output, invented data](screenshots/output.png)
 
-**The interactive demo**
+**[Try the interactive demo](https://ilaria-giunti-portfolio.vercel.app/work/dashboards/#demo)**
 
 ![AI dashboards: the demo, invented data](screenshots/demo.png)
 

@@ -32,7 +32,7 @@ Each alert has a possible answer. It is not always a lower price.
 
 ![Competitor analysis: example of the output, invented data](screenshots/output.png)
 
-**The interactive demo**
+**[Try the interactive demo](https://ilaria-giunti-portfolio.vercel.app/work/rivals/#demo)**
 
 ![Competitor analysis: the demo, invented data](screenshots/demo.png)
 

@@ -21,7 +21,7 @@ A travel company sells trips from a custom CMS. Ads need a product catalog: trip
 
 ![Product catalog: example of the output, invented data](screenshots/output.png)
 
-**The interactive demo**
+**[Try the interactive demo](https://ilaria-giunti-portfolio.vercel.app/work/catalog/#demo)**
 
 ![Product catalog: the demo, invented data](screenshots/demo.png)
 

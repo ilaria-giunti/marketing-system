@@ -20,7 +20,7 @@ New AI models come out every month, each with its own price and its own strength
 
 ![AI model choice: example of the output, invented data](screenshots/output.png)
 
-**The interactive demo**
+**[Try the interactive demo](https://ilaria-giunti-portfolio.vercel.app/work/asktutti/#demo)**
 
 ![AI model choice: the demo, invented data](screenshots/demo.png)
 

@@ -20,7 +20,7 @@ A fashion brand sells in several countries and decides the budget of each one wi
 
 ![Tracking check: example of the output, invented data](screenshots/output.png)
 
-**The interactive demo**
+**[Try the interactive demo](https://ilaria-giunti-portfolio.vercel.app/work/tracking/#demo)**
 
 ![Tracking check: the demo, invented data](screenshots/demo.png)
 

@@ -1,8 +1,16 @@
 # Marketing systems
 
-Examples of the systems I build, by **Ilaria Giunti**, Marketing Engineer.
+By **Ilaria Giunti**, Marketing Engineer & Growth Lead.
 
-They find the cause and propose the next action. A person decides.
+I build AI systems that have already brought results: more orders, record ticket sales, less manual work. They find the cause and propose the next action. A person decides.
+
+- **Orders from Meta tripled**, at almost half the cost each, for a tire marketplace
+- **Ticket revenue doubled**, €2.7M to €5.6M in three years, with a beach club’s team
+- **From 20 hours a month to 1 or 2** of account work, with my agentic system
+
+**[Open the interactive site](https://ilaria-giunti-portfolio.vercel.app/)**: every system has its own page, and a demo you can use. [Versione italiana](https://ilaria-giunti-portfolio.vercel.app/it/)
+
+[![The interactive site](screenshots/site.png)](https://ilaria-giunti-portfolio.vercel.app/)
 
 ## Content
 
@@ -46,6 +54,6 @@ They find the cause and propose the next action. A person decides.
 | [AI marketing team](ai-marketing-team) | What if the marketing team were AI agents? |
 | [AI workspace](ai-workspace) | How can people and AI agents work in the same place? |
 
-Each folder has a short explanation and screenshots. Fifteen of the seventeen also have code you can run. All data is invented.
+Each folder has a short explanation and screenshots. Fifteen of the seventeen also have code you can run. These results are real. All the data in the examples is invented, to protect clients’ sensitive data.
 
 To run all the tests: `npm test` (Node 22.18 or newer, nothing to install).

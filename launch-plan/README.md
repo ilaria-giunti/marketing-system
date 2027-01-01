@@ -20,7 +20,7 @@ A launch needs many people: brief, landing page, creatives, checks. Each team ha
 
 ![Launch plan: example of the output, invented data](screenshots/output.png)
 
-**The interactive demo**
+**[Try the interactive demo](https://ilaria-giunti-portfolio.vercel.app/work/gantt/#demo)**
 
 ![Launch plan: the demo, invented data](screenshots/demo.png)
 

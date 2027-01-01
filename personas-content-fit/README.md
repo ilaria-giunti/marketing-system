@@ -20,6 +20,10 @@ Numbers say that a video worked. They do not say why, or for whom. So teams copy
 
 ![Personas and content fit: example of the output, invented data](screenshots/output.png)
 
+**[Try the interactive demo](https://ilaria-giunti-portfolio.vercel.app/work/creative/#demo)**
+
+![The demo, invented data](screenshots/demo.png)
+
 ## Why it works this way
 
 **Why look at quality and not only at numbers?** Numbers need time and budget. A reading of the content gives a reason on the first day, and the reason is what you can use again.

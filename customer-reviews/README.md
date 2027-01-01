@@ -20,6 +20,10 @@ The best words for an ad are often already written by customers. But reviews are
 
 ![Customer reviews: example of the output, invented data](screenshots/output.png)
 
+**[Try the interactive demo](https://ilaria-giunti-portfolio.vercel.app/work/reviews/#demo)**
+
+![The demo, invented data](screenshots/demo.png)
+
 ## Why it works this way
 
 **Why correct the sample?** To understand complaints you read many bad reviews. But if you then count them as they are, unhappy customers look like 40% here, when they are 9%.

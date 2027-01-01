@@ -20,7 +20,7 @@ A small brand needs content, ads, email and analysis, but cannot hire a person f
 
 ![AI marketing team: example of the output, invented data](screenshots/output.png)
 
-**The interactive demo**
+**[Try the interactive demo](https://ilaria-giunti-portfolio.vercel.app/work/agenzzz/#demo)**
 
 ![AI marketing team: the demo, invented data](screenshots/demo.png)
 

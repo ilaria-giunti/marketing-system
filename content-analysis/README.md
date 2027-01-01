@@ -21,7 +21,7 @@ A brand publishes paid and organic content for different audiences. Performance,
 
 ![Content analysis: example of the output, invented data](screenshots/output.png)
 
-**The interactive demo**
+**[Try the interactive demo](https://ilaria-giunti-portfolio.vercel.app/work/creative/#demo)**
 
 ![Content analysis: the demo, invented data](screenshots/demo.png)
 

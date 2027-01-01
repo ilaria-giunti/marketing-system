@@ -21,7 +21,7 @@ A club sells tickets for many nights. Each night has its own target, its own aud
 
 ![Event forecast: example of the output, invented data](screenshots/output.png)
 
-**The interactive demo**
+**[Try the interactive demo](https://ilaria-giunti-portfolio.vercel.app/work/events/#demo)**
 
 ![Event forecast: the demo, invented data](screenshots/demo.png)
 

@@ -21,7 +21,7 @@ A marketplace sells tires of many brands. The media budget is the same as last y
 
 ![Pricing and ad budget: example of the output, invented data](screenshots/output.png)
 
-**The interactive demo**
+**[Try the interactive demo](https://ilaria-giunti-portfolio.vercel.app/work/tires/#demo)**
 
 ![Pricing and ad budget: the demo, invented data](screenshots/demo.png)
 
