@@ -27,7 +27,7 @@ A marketplace sells tires of many brands. The media budget is the same as last y
 
 ## The result
 
-Purchases from Meta ads doubled in a year, with the same budget or less. Account work went from about 20 hours a month to 1 or 2, so one person can run it. The system contributed to this result. It was not the only cause.
+Orders from Meta ads tripled in two years, and each order costs 46% less. Ad spend grew more slowly than orders. Account work went from about 20 hours a month to 1 or 2, so one person can run it. The system contributed to this result. It was not the only cause.
 
 ## The code
 
