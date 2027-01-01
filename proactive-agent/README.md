@@ -34,10 +34,10 @@ The person gets few messages, each one with a reason, a number and a choice. The
 
 ## The code
 
-A small version of the method, in [`code/`](code). It needs Node 22.18 or newer, and nothing to install.
+A small version of the method, in [`code/`](code). It needs Python 3.10 or newer, and nothing to install.
 
 ```bash
-node proactive-agent/code/example.ts
+python3 proactive-agent/code/example.py
 ```
 
 It prints:

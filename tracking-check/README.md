@@ -2,7 +2,7 @@
 
 **Can I trust my sales data?**
 
-A check that finds where the sales data breaks, before anyone decides.
+A check that finds where the sales data breaks, before anyone acts on it.
 
 ## The problem
 
@@ -40,10 +40,10 @@ After the fix, 107 orders out of 113 have the right country. During the fault it
 
 ## The code
 
-A small version of the method, in [`code/`](code). It needs Node 22.18 or newer, and nothing to install.
+A small version of the method, in [`code/`](code). It needs Python 3.10 or newer, and nothing to install.
 
 ```bash
-node tracking-check/code/example.ts
+python3 tracking-check/code/example.py
 ```
 
 It prints:

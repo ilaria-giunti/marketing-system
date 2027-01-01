@@ -38,10 +38,10 @@ Each content has a persona, a reason and a next version. The gaps become the nex
 
 ## The code
 
-A small version of the method, in [`code/`](code). It needs Node 22.18 or newer, and nothing to install. In real work an AI model watches the content and lists what it shows. Here the list is already in the data.
+A small version of the method, in [`code/`](code). It needs Python 3.10 or newer, and nothing to install. In real work an AI model watches the content and lists what it shows. Here the list is already in the data.
 
 ```bash
-node personas-content-fit/code/example.ts
+python3 personas-content-fit/code/example.py
 ```
 
 It prints:

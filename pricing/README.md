@@ -31,10 +31,10 @@ Orders from Meta ads tripled in two years, and each order costs 46% less. Ad spe
 
 ## The code
 
-A small version of the method, in [`code/`](code). It needs Node 22.18 or newer, and nothing to install.
+A small version of the method, in [`code/`](code). It needs Python 3.10 or newer, and nothing to install.
 
 ```bash
-node pricing/code/example.ts
+python3 pricing/code/example.py
 ```
 
 It prints:

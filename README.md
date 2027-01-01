@@ -2,9 +2,9 @@
 
 By **Ilaria Giunti**, Marketing Engineer & Growth Lead.
 
-I build AI systems that have already brought results: more orders, record ticket sales, less manual work. They find the cause and propose the next action. A person decides.
+I build AI systems that have already delivered: more orders, record ticket sales, less manual work. They find the cause and propose the next action. A person decides.
 
-- **Orders from Meta tripled**, at almost half the cost each, for a tire marketplace
+- **Orders from Meta tripled**, at almost half the cost per order, for a tire marketplace
 - **Ticket revenue doubled**, €2.7M to €5.6M in three years, with a beach club’s team
 - **From 20 hours a month to 1 or 2** of account work, with my agentic system
 
@@ -34,7 +34,6 @@ I build AI systems that have already brought results: more orders, record ticket
 | [Campaign launch](campaign-launch) | Is this campaign ready to go live? |
 | [Ads management](ads-management) | Which campaign needs a change today? |
 | [Proactive agent](proactive-agent) | When should the agent write first, and when should it stay quiet? |
-| [Launch plan](launch-plan) | What is late, and what is it blocking? |
 
 ## Data and forecasts
 
@@ -54,6 +53,6 @@ I build AI systems that have already brought results: more orders, record ticket
 | [AI marketing team](ai-marketing-team) | What if the marketing team were AI agents? |
 | [AI workspace](ai-workspace) | How can people and AI agents work in the same place? |
 
-Each folder has a short explanation and screenshots. Fifteen of the seventeen also have code you can run. These results are real. All the data in the examples is invented, to protect clients’ sensitive data.
+Each folder has a short explanation and screenshots. Fourteen of the sixteen also have code you can run. These results are real. All the data in the examples is invented, to protect clients’ sensitive data.
 
-To run all the tests: `npm test` (Node 22.18 or newer, nothing to install).
+The code is in Python, and [AI dashboards](ai-dashboards) also uses SQL. To run all the tests: `python3 run_tests.py` (Python 3.10 or newer, nothing to install).

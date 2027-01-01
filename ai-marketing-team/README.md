@@ -36,7 +36,7 @@ A small brand needs content, ads, email and analysis, but cannot hire a person f
 
 ## The result
 
-One flow from analysis to action, with a person who decides at each step.
+Companies used it to manage their campaigns: from the analysis to the action, with a person who decides at each step.
 
 ## The code
 

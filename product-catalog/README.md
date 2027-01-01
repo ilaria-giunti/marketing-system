@@ -41,10 +41,10 @@ The catalog is no longer made by hand. Marketing knows about new and sold-out tr
 
 ## The code
 
-A small version of the method, in [`code/`](code). It needs Node 22.18 or newer, and nothing to install.
+A small version of the method, in [`code/`](code). It needs Python 3.10 or newer, and nothing to install.
 
 ```bash
-node product-catalog/code/example.ts
+python3 product-catalog/code/example.py
 ```
 
 It prints:
@@ -53,9 +53,11 @@ It prints:
 Update 1, 3 trips read from the site
   iceland: sold out, taken out of the ads
 Update 2, 4 trips read from the site
+  peru: a competitor is now €120 under us
   jordan: new trip, added to the catalog
 Update 3, 4 trips read from the site
   iceland: seats are free again, back in the ads
+  jordan: a competitor is now €100 under us
 
 Catalog now
   trip     price   seats  in the ads

@@ -6,7 +6,7 @@ Agents that watch the campaigns and propose the fix, you approve.
 
 ## The problem
 
-Several brands advertise every day. Budgets, images and results change faster than a person can check. Problems are found at the weekly report, when the money is spent. And existing AI tools could not launch a complete ad: for example, they did not allow one image in the feed and another in stories.
+Consumer brands run many Meta campaigns at once. Budgets, images and results change faster than a person can check. Problems are found at the weekly report, when the money is spent. And existing AI tools could not launch a complete ad: for example, they did not allow one image in the feed and another in stories.
 
 ## What the system does
 
@@ -37,14 +37,14 @@ Several brands advertise every day. Budgets, images and results change faster th
 
 ## The result
 
-The agent goes from analysis to a complete campaign that follows the brand rules. The person decides, instead of preparing.
+The agent goes from analysis to a complete campaign within brand guidelines. The person decides, instead of preparing.
 
 ## The code
 
-A small version of the method, in [`code/`](code). It needs Node 22.18 or newer, and nothing to install.
+A small version of the method, in [`code/`](code). It needs Python 3.10 or newer, and nothing to install.
 
 ```bash
-node ads-management/code/example.ts
+python3 ads-management/code/example.py
 ```
 
 It prints:

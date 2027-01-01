@@ -52,10 +52,10 @@ The team sees the change when it happens, and can decide: answer, explain the va
 
 ## The code
 
-A small version of the method, in [`code/`](code). It needs Node 22.18 or newer, and nothing to install.
+A small version of the method, in [`code/`](code). It needs Python 3.10 or newer, and nothing to install.
 
 ```bash
-node competitor-analysis/code/example.ts
+python3 competitor-analysis/code/example.py
 ```
 
 It prints:

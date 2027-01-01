@@ -34,10 +34,10 @@ The campaign starts with the page, the price and the tracking already checked. T
 
 ## The code
 
-A small version of the method, in [`code/`](code). It needs Node 22.18 or newer, and nothing to install.
+A small version of the method, in [`code/`](code). It needs Python 3.10 or newer, and nothing to install.
 
 ```bash
-node campaign-launch/code/example.ts
+python3 campaign-launch/code/example.py
 ```
 
 It prints:

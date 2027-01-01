@@ -34,10 +34,10 @@ People write in one place and the right agent answers. The strongest model is us
 
 ## The code
 
-A small version of the method, in [`code/`](code). It needs Node 22.18 or newer, and nothing to install. In the product a small AI model chooses the agent. Here it is a short word list, so you can read how it works.
+A small version of the method, in [`code/`](code). It needs Python 3.10 or newer, and nothing to install. In the product a small AI model chooses the agent. Here it is a short word list, so you can read how it works.
 
 ```bash
-node ai-router/code/example.ts
+python3 ai-router/code/example.py
 ```
 
 It prints:

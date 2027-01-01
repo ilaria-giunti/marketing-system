@@ -2,7 +2,7 @@
 
 **What do customers say, and which words belong in the ads?**
 
-A system that reads reviews from Trustpilot, Amazon, Reddit and comments, and turns them into content ideas.
+A system that reads everything customers write about you, on Trustpilot, Amazon, Reddit and in comments, and turns it into content ideas and fixes.
 
 ## The problem
 
@@ -38,10 +38,10 @@ The team gets words that customers really use, for each persona, and a list of p
 
 ## The code
 
-A small version of the method, in [`code/`](code). It needs Node 22.18 or newer, and nothing to install. In real work an AI model reads each review and adds persona and themes. Here they are already in the data.
+A small version of the method, in [`code/`](code). It needs Python 3.10 or newer, and nothing to install. In real work an AI model reads each review and adds persona and themes. Here they are already in the data.
 
 ```bash
-node customer-reviews/code/example.ts
+python3 customer-reviews/code/example.py
 ```
 
 It prints:

@@ -37,14 +37,16 @@ Companies already have their data in one place, and many dashboards. Someone sti
 
 ## The result
 
-The product does not stop at “what happened”. It says what matters most, why, and what to do next.
+The product does not stop at “what happened”. It gives a ranked list of problems, the reason for each one, and the next action.
 
 ## The code
 
-A small version of the method, in [`code/`](code). It needs Node 22.18 or newer, and nothing to install.
+A small version of the method, in [`code/`](code). It needs Python 3.10 or newer, and nothing to install.
+
+The sales are in a SQL database (SQLite). A question can only become a known metric, known filters and a number of weeks. It can never write its own SQL. The table is in [`schema.sql`](code/schema.sql), and the query is in [`totals.sql`](code/totals.sql).
 
 ```bash
-node ai-dashboards/code/example.ts
+python3 ai-dashboards/code/example.py
 ```
 
 It prints:

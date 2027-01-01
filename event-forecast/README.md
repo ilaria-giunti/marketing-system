@@ -33,7 +33,7 @@ A club sells tickets for many nights. Each night has its own target, its own aud
 
 **Why split new and regular guests?** The same gap needs a different action. New guests missing: ads. Regular guests missing: a message to them, which costs much less.
 
-**Why show the forecast error?** A forecast without its error looks sure. With an error of about 11% one week before, a small gap is not an alarm.
+**Why show the forecast error?** A forecast without its error looks sure. In the real work it was about 11% one week before, so a small gap is not an alarm. The invented nights in this folder give a different number.
 
 ## The result
 
@@ -41,20 +41,22 @@ More than three events beat the previous record of online tickets. The forecast 
 
 ## The code
 
-A small version of the method, in [`code/`](code). It needs Node 22.18 or newer, and nothing to install.
+A small version of the method, in [`code/`](code). It needs Python 3.10 or newer, and nothing to install.
+
+The forecast is in [`forecast.py`](code/forecast.py). It is tested only on nights it has not seen. The cause is in [`diagnose.py`](code/diagnose.py), the proposal in [`propose.py`](code/propose.py), and the limits on spend in [`guard.py`](code/guard.py).
 
 ```bash
-node event-forecast/code/example.ts
+python3 event-forecast/code/example.py
 ```
 
 It prints:
 
 ```text
-Story "checkout": 527 tickets sold, 635 expected, 9 days to go
-  status: behind, tickets missing: 108
-  where:  purchase 108
+Story "checkout": 497 tickets sold, 635 expected, 9 days to go
+  status: behind, tickets missing: 138
+  where:  traffic 8, purchase 130
   action: fix_step (purchase)
-  expected: 138 to 388 more tickets
+  expected: 134 to 385 more tickets
   waiting for a person to approve
 
 Story "traffic": 495 tickets sold, 635 expected, 9 days to go

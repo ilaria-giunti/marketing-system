@@ -37,7 +37,7 @@ A team talks in Slack, plans in Asana, writes in Notion and asks an AI in anothe
 
 ## The result
 
-One tool can take the place of several subscriptions. The product is in testing, so the saving above is a calculation, not a measured result.
+Companies use it in place of tools like Slack and Asana, and to keep AI credits under control. Some are in the legal sector, because it works with local AI models on private servers. The saving on subscriptions is a calculation, not a measured result.
 
 ## The code
 

@@ -22,279 +22,279 @@
  "expected": [
   {
    "lead": 45,
-   "low": 20,
-   "mid": 41,
-   "high": 70
-  },
-  {
-   "lead": 44,
-   "low": 22,
-   "mid": 46,
-   "high": 75
-  },
-  {
-   "lead": 43,
    "low": 26,
-   "mid": 48,
+   "mid": 41,
    "high": 81
   },
   {
+   "lead": 44,
+   "low": 30,
+   "mid": 46,
+   "high": 88
+  },
+  {
+   "lead": 43,
+   "low": 33,
+   "mid": 48,
+   "high": 93
+  },
+  {
    "lead": 42,
-   "low": 27,
+   "low": 35,
    "mid": 53,
-   "high": 87
+   "high": 97
   },
   {
    "lead": 41,
-   "low": 30,
+   "low": 37,
    "mid": 57,
-   "high": 91
+   "high": 99
   },
   {
    "lead": 40,
-   "low": 33,
+   "low": 40,
    "mid": 60,
-   "high": 96
+   "high": 106
   },
   {
    "lead": 39,
-   "low": 35,
-   "mid": 67,
-   "high": 101
-  },
-  {
-   "lead": 38,
-   "low": 38,
-   "mid": 71,
-   "high": 109
-  },
-  {
-   "lead": 37,
-   "low": 43,
-   "mid": 76,
-   "high": 117
-  },
-  {
-   "lead": 36,
    "low": 46,
-   "mid": 82,
+   "mid": 67,
    "high": 122
   },
   {
-   "lead": 35,
-   "low": 52,
-   "mid": 89,
-   "high": 129
+   "lead": 38,
+   "low": 47,
+   "mid": 71,
+   "high": 131
   },
   {
-   "lead": 34,
-   "low": 56,
-   "mid": 95,
+   "lead": 37,
+   "low": 55,
+   "mid": 76,
    "high": 138
   },
   {
+   "lead": 36,
+   "low": 57,
+   "mid": 82,
+   "high": 141
+  },
+  {
+   "lead": 35,
+   "low": 61,
+   "mid": 89,
+   "high": 150
+  },
+  {
+   "lead": 34,
+   "low": 68,
+   "mid": 95,
+   "high": 158
+  },
+  {
    "lead": 33,
-   "low": 63,
+   "low": 77,
    "mid": 102,
-   "high": 145
+   "high": 162
   },
   {
    "lead": 32,
-   "low": 68,
+   "low": 82,
    "mid": 109,
-   "high": 153
+   "high": 175
   },
   {
    "lead": 31,
-   "low": 75,
+   "low": 91,
    "mid": 118,
-   "high": 161
+   "high": 189
   },
   {
    "lead": 30,
-   "low": 82,
+   "low": 102,
    "mid": 129,
-   "high": 170
-  },
-  {
-   "lead": 29,
-   "low": 89,
-   "mid": 138,
-   "high": 182
-  },
-  {
-   "lead": 28,
-   "low": 100,
-   "mid": 149,
    "high": 198
   },
   {
+   "lead": 29,
+   "low": 107,
+   "mid": 138,
+   "high": 206
+  },
+  {
+   "lead": 28,
+   "low": 115,
+   "mid": 149,
+   "high": 213
+  },
+  {
    "lead": 27,
-   "low": 108,
+   "low": 121,
    "mid": 160,
-   "high": 209
+   "high": 224
   },
   {
    "lead": 26,
-   "low": 117,
+   "low": 133,
    "mid": 171,
-   "high": 219
+   "high": 238
   },
   {
    "lead": 25,
-   "low": 127,
+   "low": 140,
    "mid": 186,
-   "high": 236
+   "high": 253
   },
   {
    "lead": 24,
-   "low": 141,
+   "low": 152,
    "mid": 201,
-   "high": 248
+   "high": 270
   },
   {
    "lead": 23,
-   "low": 154,
+   "low": 163,
    "mid": 213,
-   "high": 265
+   "high": 284
   },
   {
    "lead": 22,
-   "low": 170,
+   "low": 180,
    "mid": 231,
-   "high": 287
+   "high": 309
   },
   {
    "lead": 21,
-   "low": 193,
+   "low": 196,
    "mid": 251,
-   "high": 306
+   "high": 326
   },
   {
    "lead": 20,
-   "low": 207,
+   "low": 211,
    "mid": 274,
-   "high": 321
+   "high": 349
   },
   {
    "lead": 19,
-   "low": 228,
+   "low": 233,
    "mid": 294,
-   "high": 345
+   "high": 374
   },
   {
    "lead": 18,
-   "low": 247,
+   "low": 257,
    "mid": 316,
-   "high": 364
+   "high": 396
   },
   {
    "lead": 17,
-   "low": 272,
+   "low": 286,
    "mid": 337,
-   "high": 392
+   "high": 420
   },
   {
    "lead": 16,
-   "low": 300,
+   "low": 304,
    "mid": 367,
-   "high": 423
+   "high": 447
   },
   {
    "lead": 15,
-   "low": 326,
+   "low": 331,
    "mid": 398,
-   "high": 452
+   "high": 490
   },
   {
    "lead": 14,
-   "low": 359,
+   "low": 351,
    "mid": 429,
-   "high": 484
+   "high": 529
   },
   {
    "lead": 13,
-   "low": 393,
+   "low": 387,
    "mid": 461,
-   "high": 518
+   "high": 561
   },
   {
    "lead": 12,
-   "low": 424,
+   "low": 418,
    "mid": 497,
-   "high": 556
+   "high": 607
   },
   {
    "lead": 11,
-   "low": 456,
+   "low": 451,
    "mid": 540,
-   "high": 597
+   "high": 649
   },
   {
    "lead": 10,
-   "low": 494,
+   "low": 477,
    "mid": 586,
-   "high": 642
+   "high": 697
   },
   {
    "lead": 9,
-   "low": 548,
+   "low": 516,
    "mid": 635,
-   "high": 691
+   "high": 744
   },
   {
    "lead": 8,
-   "low": 614,
+   "low": 559,
    "mid": 686,
-   "high": 736
+   "high": 801
   },
   {
    "lead": 7,
-   "low": 666,
+   "low": 610,
    "mid": 748,
-   "high": 805
+   "high": 863
   },
   {
    "lead": 6,
-   "low": 730,
+   "low": 678,
    "mid": 809,
-   "high": 862
+   "high": 916
   },
   {
    "lead": 5,
-   "low": 800,
+   "low": 729,
    "mid": 879,
-   "high": 932
+   "high": 995
   },
   {
    "lead": 4,
-   "low": 874,
+   "low": 793,
    "mid": 951,
-   "high": 1015
-  },
-  {
-   "lead": 3,
-   "low": 964,
-   "mid": 1036,
    "high": 1082
   },
   {
+   "lead": 3,
+   "low": 861,
+   "mid": 1036,
+   "high": 1204
+  },
+  {
    "lead": 2,
-   "low": 1075,
+   "low": 939,
    "mid": 1145,
-   "high": 1179
+   "high": 1337
   },
   {
    "lead": 1,
-   "low": 1214,
+   "low": 1040,
    "mid": 1255,
-   "high": 1283
+   "high": 1445
   },
   {
    "lead": 0,
-   "low": 1391,
+   "low": 1210,
    "mid": 1391,
-   "high": 1391
+   "high": 1592
   }
  ],
  "scenarios": {
@@ -331,63 +331,63 @@
     368,
     405,
     435,
-    472,
-    486,
-    497,
-    509,
-    519,
-    527
+    444,
+    456,
+    461,
+    467,
+    480,
+    497
    ],
    "ads": {
-    "days": 5,
-    "spend": 2765,
-    "impressions": 329225,
-    "clicks": 5064,
-    "views": 2436,
-    "carts": 312,
-    "checkouts": 203,
-    "orders": 17
+    "days": 6,
+    "spend": 2312,
+    "impressions": 275281,
+    "clicks": 4129,
+    "views": 1941,
+    "carts": 263,
+    "checkouts": 173,
+    "orders": 15
    },
    "adsBefore": {
     "days": 7,
-    "spend": 2303,
-    "impressions": 274129,
-    "clicks": 4174,
-    "views": 2011,
-    "carts": 255,
-    "checkouts": 163,
-    "orders": 60
+    "spend": 2134,
+    "impressions": 254052,
+    "clicks": 3837,
+    "views": 1833,
+    "carts": 232,
+    "checkouts": 149,
+    "orders": 55
    },
    "channels": [
     {
      "id": "ads",
-     "sold": 37,
-     "expected": 135
+     "sold": 33,
+     "expected": 162
     },
     {
      "id": "other",
-     "sold": 18,
-     "expected": 73
+     "sold": 29,
+     "expected": 87
     }
    ],
    "later": {
     "approve": [
-     539,
-     622,
-     695,
-     769,
-     843,
-     937,
-     1040
+     509,
+     592,
+     665,
+     739,
+     813,
+     907,
+     1010
     ],
     "reject": [
-     539,
-     560,
-     574,
-     593,
-     610,
-     634,
-     660
+     509,
+     530,
+     544,
+     563,
+     580,
+     604,
+     630
     ]
    }
   },
@@ -488,30 +488,30 @@
  "backtest": {
   "n": 208,
   "nights": 52,
-  "mape": 0.07889722170858274,
-  "naiveMape": 0.12277792033947749,
-  "coverage80": 0.88125,
-  "coverageN": 160,
+  "mape": 0.07999312677483181,
+  "naiveMape": 0.12553996767981698,
+  "coverage80": 0.8092105263157895,
+  "coverageN": 152,
   "byLead": [
    {
     "lead": 7,
-    "mape": 0.0481440419672627,
-    "naiveMape": 0.12277792033947749
+    "mape": 0.04787951958192663,
+    "naiveMape": 0.12417375781246695
    },
    {
     "lead": 14,
-    "mape": 0.07247100864851255,
-    "naiveMape": 0.12277792033947749
+    "mape": 0.07184725307832422,
+    "naiveMape": 0.125503675306962
    },
    {
     "lead": 21,
-    "mape": 0.09017967927453102,
-    "naiveMape": 0.12277792033947749
+    "mape": 0.09224841866790251,
+    "naiveMape": 0.12614218866663682
    },
    {
     "lead": 28,
-    "mape": 0.10479415694402469,
-    "naiveMape": 0.12277792033947749
+    "mape": 0.10799731577117387,
+    "naiveMape": 0.1263402489332022
    }
   ],
   "points": [
@@ -523,37 +523,37 @@
    {
     "lead": 14,
     "actual": 1340,
-    "predicted": 1185
+    "predicted": 1191
    },
    {
     "lead": 14,
     "actual": 1337,
-    "predicted": 1431
+    "predicted": 1415
    },
    {
     "lead": 14,
     "actual": 1099,
-    "predicted": 1268
+    "predicted": 1238
    },
    {
     "lead": 14,
     "actual": 1299,
-    "predicted": 1211
+    "predicted": 1209
    },
    {
     "lead": 14,
     "actual": 853,
-    "predicted": 912
+    "predicted": 901
    },
    {
     "lead": 14,
     "actual": 824,
-    "predicted": 987
+    "predicted": 994
    },
    {
     "lead": 14,
     "actual": 1396,
-    "predicted": 1448
+    "predicted": 1457
    },
    {
     "lead": 14,
@@ -563,87 +563,87 @@
    {
     "lead": 14,
     "actual": 877,
-    "predicted": 727
+    "predicted": 720
    },
    {
     "lead": 14,
     "actual": 669,
-    "predicted": 727
+    "predicted": 724
    },
    {
     "lead": 14,
     "actual": 900,
-    "predicted": 853
+    "predicted": 849
    },
    {
     "lead": 14,
     "actual": 1421,
-    "predicted": 1212
+    "predicted": 1217
    },
    {
     "lead": 14,
     "actual": 1431,
-    "predicted": 1357
+    "predicted": 1346
    },
    {
     "lead": 14,
     "actual": 1600,
-    "predicted": 1752
+    "predicted": 1714
    },
    {
     "lead": 14,
     "actual": 1263,
-    "predicted": 1446
+    "predicted": 1411
    },
    {
     "lead": 14,
     "actual": 930,
-    "predicted": 773
+    "predicted": 781
    },
    {
     "lead": 14,
     "actual": 1571,
-    "predicted": 1650
+    "predicted": 1666
    },
    {
     "lead": 14,
     "actual": 1488,
-    "predicted": 1427
+    "predicted": 1414
    },
    {
     "lead": 14,
     "actual": 1463,
-    "predicted": 1602
+    "predicted": 1564
    },
    {
     "lead": 14,
     "actual": 1574,
-    "predicted": 1559
+    "predicted": 1535
    },
    {
     "lead": 14,
     "actual": 977,
-    "predicted": 989
+    "predicted": 993
    },
    {
     "lead": 14,
     "actual": 529,
-    "predicted": 700
+    "predicted": 703
    },
    {
     "lead": 14,
     "actual": 864,
-    "predicted": 973
+    "predicted": 1000
    },
    {
     "lead": 14,
     "actual": 996,
-    "predicted": 1045
+    "predicted": 1074
    },
    {
     "lead": 14,
     "actual": 886,
-    "predicted": 873
+    "predicted": 882
    },
    {
     "lead": 14,
@@ -653,42 +653,42 @@
    {
     "lead": 14,
     "actual": 975,
-    "predicted": 960
+    "predicted": 973
    },
    {
     "lead": 14,
     "actual": 977,
-    "predicted": 970
+    "predicted": 985
    },
    {
     "lead": 14,
     "actual": 659,
-    "predicted": 757
+    "predicted": 759
    },
    {
     "lead": 14,
     "actual": 827,
-    "predicted": 867
+    "predicted": 873
    },
    {
     "lead": 14,
     "actual": 619,
-    "predicted": 624
+    "predicted": 632
    },
    {
     "lead": 14,
     "actual": 848,
-    "predicted": 820
+    "predicted": 821
    },
    {
     "lead": 14,
     "actual": 893,
-    "predicted": 916
+    "predicted": 918
    },
    {
     "lead": 14,
     "actual": 1200,
-    "predicted": 1232
+    "predicted": 1241
    },
    {
     "lead": 14,
@@ -698,82 +698,82 @@
    {
     "lead": 14,
     "actual": 918,
-    "predicted": 956
+    "predicted": 946
    },
    {
     "lead": 14,
     "actual": 719,
-    "predicted": 686
+    "predicted": 688
    },
    {
     "lead": 14,
     "actual": 821,
-    "predicted": 791
+    "predicted": 798
    },
    {
     "lead": 14,
     "actual": 716,
-    "predicted": 692
+    "predicted": 701
    },
    {
     "lead": 14,
     "actual": 1195,
-    "predicted": 1259
+    "predicted": 1274
    },
    {
     "lead": 14,
     "actual": 990,
-    "predicted": 925
+    "predicted": 926
    },
    {
     "lead": 14,
     "actual": 1019,
-    "predicted": 973
+    "predicted": 968
    },
    {
     "lead": 14,
     "actual": 1600,
-    "predicted": 1643
+    "predicted": 1655
    },
    {
     "lead": 14,
     "actual": 1137,
-    "predicted": 1154
+    "predicted": 1155
    },
    {
     "lead": 14,
     "actual": 1434,
-    "predicted": 1607
+    "predicted": 1599
    },
    {
     "lead": 14,
     "actual": 1587,
-    "predicted": 1721
+    "predicted": 1725
    },
    {
     "lead": 14,
     "actual": 1518,
-    "predicted": 1417
+    "predicted": 1421
    },
    {
     "lead": 14,
     "actual": 853,
-    "predicted": 901
+    "predicted": 892
    },
    {
     "lead": 14,
     "actual": 759,
-    "predicted": 783
+    "predicted": 777
    },
    {
     "lead": 14,
     "actual": 818,
-    "predicted": 756
+    "predicted": 764
    },
    {
     "lead": 14,
     "actual": 1367,
-    "predicted": 1374
+    "predicted": 1385
    }
   ]
  }

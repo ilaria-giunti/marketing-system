@@ -40,10 +40,10 @@ You see the answers together and choose. The product is online.
 
 ## The code
 
-A small version of the method, in [`code/`](code). It needs Node 22.18 or newer, and nothing to install.
+A small version of the method, in [`code/`](code). It needs Python 3.10 or newer, and nothing to install.
 
 ```bash
-node ai-model-choice/code/example.ts
+python3 ai-model-choice/code/example.py
 ```
 
 It prints:
